@@ -20,10 +20,10 @@ O projeto está organizado em três listas de exercícios:
 
 | Lista | Quantidade de exercícios |
 |:---|:---:|
-| Lista 01 | 9 exercícios |
-| Lista 02 | 9 exercícios |
+| Lista 01 | 10 exercícios |
 | Lista 03 | 9 exercícios |
-| **Total** | **27 exercícios** |
+| Lista 04 | 9 exercícios |
+| **Total** | **29 exercícios** |
 
 Cada atividade apresenta uma situação-problema, acompanhada de sua respectiva solução desenvolvida em Python.
 
